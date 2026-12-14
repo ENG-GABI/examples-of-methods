@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abdalla\\source\\repos\\assignments\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D978D9A2-3178-4525-8AC5-4E724E04B9F5}|assignments\\assignments.csproj|c:\\users\\abdalla\\source\\repos\\assignments\\assignments\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D978D9A2-3178-4525-8AC5-4E724E04B9F5}|assignments\\assignments.csproj|solutionrelative:assignments\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Abdalla\\source\\repos\\assignments\\assignments\\Form1.cs",
+              "RelativeDocumentMoniker": "assignments\\Form1.cs",
+              "ToolTip": "C:\\Users\\Abdalla\\source\\repos\\assignments\\assignments\\Form1.cs",
+              "RelativeToolTip": "assignments\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T05:18:46.301Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

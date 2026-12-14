@@ -1,0 +1,10 @@
+C:\Users\Abdalla\source\repos\hours worked\hours worked\obj\Debug\hours worked.csproj.AssemblyReference.cache
+C:\Users\Abdalla\source\repos\hours worked\hours worked\obj\Debug\hours_worked.Form1.resources
+C:\Users\Abdalla\source\repos\hours worked\hours worked\obj\Debug\hours_worked.Properties.Resources.resources
+C:\Users\Abdalla\source\repos\hours worked\hours worked\obj\Debug\hours worked.csproj.GenerateResource.cache
+C:\Users\Abdalla\source\repos\hours worked\hours worked\obj\Debug\hours worked.csproj.CoreCompileInputs.cache
+C:\Users\Abdalla\source\repos\hours worked\hours worked\bin\Debug\hours worked.exe.config
+C:\Users\Abdalla\source\repos\hours worked\hours worked\bin\Debug\hours worked.exe
+C:\Users\Abdalla\source\repos\hours worked\hours worked\bin\Debug\hours worked.pdb
+C:\Users\Abdalla\source\repos\hours worked\hours worked\obj\Debug\hours worked.exe
+C:\Users\Abdalla\source\repos\hours worked\hours worked\obj\Debug\hours worked.pdb

@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abdalla\\source\\repos\\hours worked\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A0D244-99E2-4AE3-9036-A2FDDECE1691}|hours worked\\hours worked.csproj|c:\\users\\abdalla\\source\\repos\\hours worked\\hours worked\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E2A0D244-99E2-4AE3-9036-A2FDDECE1691}|hours worked\\hours worked.csproj|solutionrelative:hours worked\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A0D244-99E2-4AE3-9036-A2FDDECE1691}|hours worked\\hours worked.csproj|C:\\Users\\Abdalla\\source\\repos\\hours worked\\hours worked\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A0D244-99E2-4AE3-9036-A2FDDECE1691}|hours worked\\hours worked.csproj|solutionrelative:hours worked\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Abdalla\\source\\repos\\hours worked\\hours worked\\Form1.cs",
+              "RelativeDocumentMoniker": "hours worked\\Form1.cs",
+              "ToolTip": "C:\\Users\\Abdalla\\source\\repos\\hours worked\\hours worked\\Form1.cs",
+              "RelativeToolTip": "hours worked\\Form1.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowBsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-12T05:48:40.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdalla\\source\\repos\\hours worked\\hours worked\\Form1.cs",
+              "RelativeDocumentMoniker": "hours worked\\Form1.cs",
+              "ToolTip": "C:\\Users\\Abdalla\\source\\repos\\hours worked\\hours worked\\Form1.cs [Design]",
+              "RelativeToolTip": "hours worked\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-12T05:43:38.986Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

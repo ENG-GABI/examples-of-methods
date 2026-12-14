@@ -1,0 +1,11 @@
+C:\Users\Abdalla\source\repos\assignment\assignment\bin\Debug\assignment.exe.config
+C:\Users\Abdalla\source\repos\assignment\assignment\bin\Debug\assignment.exe
+C:\Users\Abdalla\source\repos\assignment\assignment\bin\Debug\assignment.pdb
+C:\Users\Abdalla\source\repos\assignment\assignment\obj\Debug\assignment.csproj.AssemblyReference.cache
+C:\Users\Abdalla\source\repos\assignment\assignment\obj\Debug\assignment.Form1.resources
+C:\Users\Abdalla\source\repos\assignment\assignment\obj\Debug\assignment.birthday.resources
+C:\Users\Abdalla\source\repos\assignment\assignment\obj\Debug\assignment.Properties.Resources.resources
+C:\Users\Abdalla\source\repos\assignment\assignment\obj\Debug\assignment.csproj.GenerateResource.cache
+C:\Users\Abdalla\source\repos\assignment\assignment\obj\Debug\assignment.csproj.CoreCompileInputs.cache
+C:\Users\Abdalla\source\repos\assignment\assignment\obj\Debug\assignment.exe
+C:\Users\Abdalla\source\repos\assignment\assignment\obj\Debug\assignment.pdb

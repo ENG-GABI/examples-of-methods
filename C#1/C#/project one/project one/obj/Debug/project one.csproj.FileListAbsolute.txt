@@ -1,0 +1,10 @@
+C:\Users\Abdalla\source\repos\project one\project one\bin\Debug\project one.exe.config
+C:\Users\Abdalla\source\repos\project one\project one\bin\Debug\project one.exe
+C:\Users\Abdalla\source\repos\project one\project one\bin\Debug\project one.pdb
+C:\Users\Abdalla\source\repos\project one\project one\obj\Debug\project one.csproj.AssemblyReference.cache
+C:\Users\Abdalla\source\repos\project one\project one\obj\Debug\project_one.Form1.resources
+C:\Users\Abdalla\source\repos\project one\project one\obj\Debug\project_one.Properties.Resources.resources
+C:\Users\Abdalla\source\repos\project one\project one\obj\Debug\project one.csproj.GenerateResource.cache
+C:\Users\Abdalla\source\repos\project one\project one\obj\Debug\project one.csproj.CoreCompileInputs.cache
+C:\Users\Abdalla\source\repos\project one\project one\obj\Debug\project one.exe
+C:\Users\Abdalla\source\repos\project one\project one\obj\Debug\project one.pdb

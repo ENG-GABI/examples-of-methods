@@ -1,0 +1,10 @@
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\obj\Debug\course plan and service plan.csproj.AssemblyReference.cache
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\obj\Debug\course_plan_and_service_plan.Properties.Resources.resources
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\obj\Debug\course plan and service plan.csproj.GenerateResource.cache
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\obj\Debug\course plan and service plan.csproj.CoreCompileInputs.cache
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\bin\Debug\course plan and service plan.exe.config
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\bin\Debug\course plan and service plan.exe
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\bin\Debug\course plan and service plan.pdb
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\obj\Debug\course_plan_and_service_plan.Form1.resources
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\obj\Debug\course plan and service plan.exe
+C:\Users\Abdalla\source\repos\course plan and service plan\course plan and service plan\obj\Debug\course plan and service plan.pdb
